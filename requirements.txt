@@ -1,0 +1,7 @@
+streamlit
+numpy
+sounddevice
+speech_recognition
+threading
+pyaudio
+pygame
